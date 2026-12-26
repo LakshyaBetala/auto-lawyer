@@ -1,4 +1,3 @@
-```markdown
 # ⚖️ AutoLawyer – Multi-Agent AI for Legal Case Drafting
 
 AutoLawyer is a full-stack, offline-first LegalTech platform that uses **multi-agent AI systems** powered by **GPT4All (local LLMs)** to automate the drafting of legal briefs. Designed for legal professionals, students, and researchers, it simulates a legal team by coordinating **research**, **drafting**, and **summarization** agents in a LangGraph workflow.
@@ -61,7 +60,7 @@ autolawyer/
 ├── README.md               # This file
 └── run\_backend.sh          # Start script for backend and model
 
-````
+```
 
 ---
 
@@ -70,9 +69,9 @@ autolawyer/
 ### 1️⃣ Clone the Repo
 
 ```bash
-git clone https://github.com/yourusername/AutoLawyer.git
-cd AutoLawyer
-````
+git clone https://github.com/LakshyaBetala/auto-lawyer.git
+cd auto-lawyer
+```
 
 ### 2️⃣ Download the LLM Model
 
@@ -143,4 +142,3 @@ npm run dev
 MIT License. No AI-generated content should be considered legal advice.
 
 ---
-
